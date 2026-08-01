@@ -18,5 +18,5 @@ Golang/Python-разработчик с опытом проектировани�
 [<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36"/>](https://www.docker.com/)
 [<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36"/>](https://www.linux.org)
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Onigiri-droid&theme=discord_old_blurple)  ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Onigiri-droid&theme=discord_old_blurple)
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Onigiri-droid&theme=discord_old_blurple)  
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Onigiri-droid&theme=discord_old_blurple)
